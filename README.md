@@ -1,16 +1,21 @@
-## Hi there 👋
+# Muhammad Syukron
 
-<!--
-**SyukronJR/SyukronJR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Technology Student
 
-Here are some ideas to get you started:
+Interested in Web3, Blockchain, Smart Contract Development, and Full Stack Web Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+Solidity • Hardhat • Ethereum • Next.js • React • TypeScript • JavaScript • Tailwind CSS
+
+## Featured Project
+
+- Web3 Escrow Payment
+  - Ethereum Smart Contract
+  - Next.js
+  - Ethers.js
+  - MetaMask
+  - Hardhat
+
+Repository:
+https://github.com/SyukronJR/Web3-EscrowPayment
