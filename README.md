@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Hi, I'm Muhammad Syuukron - FullStack Developer" width="100%" />
+  <img src="./assets/banner.jpeg" alt="Hi, I'm Muhammad Syuukron - FullStack Developer" width="100%" />
 </p>
 
 <p align="center">
