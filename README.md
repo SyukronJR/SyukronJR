@@ -45,7 +45,6 @@
   <img src="https://img.shields.io/badge/Solidity-111827?style=for-the-badge&logo=solidity&logoColor=FFFFFF" alt="Solidity" />
   <img src="https://img.shields.io/badge/Ethereum-111827?style=for-the-badge&logo=ethereum&logoColor=3C3C3D" alt="Ethereum" />
   <img src="https://img.shields.io/badge/Ethers.js-111827?style=for-the-badge&logo=ethers&logoColor=2535A0" alt="Ethers.js" />
-  <img src="https://img.shields.io/badge/Wagmi-111827?style=for-the-badge&logo=wagmi&logoColor=FFFFFF" alt="Wagmi" />
   <img src="https://img.shields.io/badge/Hardhat-111827?style=for-the-badge&logo=hardhat&logoColor=FFF100" alt="Hardhat" />
 </p>
 
