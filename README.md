@@ -56,7 +56,7 @@
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=SyukronJR&theme=dark&hide_border=true&background=111827&ring=0D6E5D&fire=0D6E5D&currStreakLabel=FFFFFF" alt="GitHub contribution streak" width="100%" />
     </td>
     <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SyukronJR&theme=github_dark" alt="GitHub Profile Stats" width="100%" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SyukronJR&theme=github_dark" alt="Top Languages" width="100%" />
     </td>
   </tr>
 </table>
