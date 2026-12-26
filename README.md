@@ -50,16 +50,9 @@
 
 ## GitHub Statistics
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=SyukronJR&theme=dark&hide_border=true&background=111827&ring=0D6E5D&fire=0D6E5D&currStreakLabel=FFFFFF" alt="GitHub contribution streak" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SyukronJR&theme=github_dark" alt="Top Languages" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SyukronJR&theme=dark&hide_border=true&background=111827&ring=0D6E5D&fire=0D6E5D&currStreakLabel=FFFFFF" alt="GitHub contribution streak" />
+</p>
 
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SyukronJR/SyukronJR/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
